@@ -1,0 +1,27 @@
+# The go-fast marks
+
+The saucer disc: a Signal disc with a saucer cut out of it in Bone, tilted
+as it moves. It follows the andrewoshei.com brand (its design system's
+colours, type and disc shape), as the AO monogram does.
+
+| Token | Hex | Use here |
+|---|---|---|
+| Bone | `#F4F1EA` | the saucer; light backgrounds |
+| Ink | `#0E0D0B` | the wordmark on light backgrounds; the one-colour disc |
+| Signal | `#D9531E` | the disc |
+| Smoke | `#6B6862` | the line under the wordmark (`#A39F97` on Ink) |
+
+The wordmark is Inter 800 and the line JetBrains Mono, outlined to paths.
+
+| File | For |
+|---|---|
+| `gofast-icon.svg`, `gofast-icon-{512,256,128,64,32,16}.png` | the mark, on a transparent background |
+| `gofast-icon-ink.svg` | where one colour is needed |
+| `gofast-avatar-1024.png` | avatars (the disc on Bone; GitHub rounds the corners) |
+| `../profile/banner-{light,dark}.svg` | the banner: disc, wordmark and line, for light and dark backgrounds |
+
+The saucer is always one colour, cut out of the disc. Signal stays the
+disc's colour only.
+
+Rebuild everything with `python3 -I brand/build.py <fonts-dir>`, where the
+directory holds the brand's `Inter.woff2` and `JetBrainsMono.woff2`.
