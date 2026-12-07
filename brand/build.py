@@ -19,6 +19,7 @@ from fontTools.ttLib import TTFont
 from fontTools.varLib import instancer
 
 BONE, INK, SIGNAL, SMOKE, SMOKE_ON_INK = "#F4F1EA", "#0E0D0B", "#D9531E", "#6B6862", "#A39F97"
+TAGLINE = "The truth is out there. go-fast helps you find it."
 HERE = Path(__file__).resolve().parent
 PROFILE = HERE.parent / "profile"
 
@@ -64,9 +65,11 @@ def banner(inter: TTFont, mono: TTFont, text: str, line: str) -> str:
     height of the wordmark; the line under it in mono."""
     size = 120
     word, word_w = run(inter, "go-fast", size, tracking=-0.04)
-    tag, tag_w = run(mono, "text, tables and the places they came from", 21, tracking=0.02)
     cap = inter["OS/2"].sCapHeight * size / inter["head"].unitsPerEm
     d, gap, pad = cap * 1.05, 0.32 * size, 24
+    # The line spans the lockup (disc to the end of the wordmark), at most 21px.
+    _, unit_w = run(mono, TAGLINE, 1, tracking=0.02)
+    tag, tag_w = run(mono, TAGLINE, min(21, (d + gap + word_w - 2) / unit_w), tracking=0.02)
     base = pad + size * 0.98
     tag_y = base + size * 0.56
     width = max(pad + d + gap + word_w, pad + 2 + tag_w) + pad

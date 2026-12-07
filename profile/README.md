@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/go-fast-docs/.github/main/profile/banner-dark.svg">
-  <img alt="go-fast: text, tables and the places they came from" src="https://raw.githubusercontent.com/go-fast-docs/.github/main/profile/banner-light.svg" width="520">
+  <img alt="go-fast: the truth is out there. go-fast helps you find it." src="https://raw.githubusercontent.com/go-fast-docs/.github/main/profile/banner-light.svg" width="520">
 </picture>
 
 Go libraries and a command that read documents of many formats into one model of text and tables, where every block records the place in the file it came from: a box on a page, a cell range, a byte range. Built for search and retrieval over real document collections, where an answer has to cite its source.
