@@ -18,10 +18,11 @@ The wordmark is Inter 800 and the line JetBrains Mono, outlined to paths.
 | `gofast-icon.svg`, `gofast-icon-{512,256,128,64,32,16}.png` | the mark, on a transparent background |
 | `gofast-icon-ink.svg` | where one colour is needed |
 | `gofast-avatar-1024.png` | avatars (the disc on Bone; GitHub rounds the corners) |
+| `gofast-avatar-1024-nobg.png` | avatars: the disc on a transparent background (not made by `build.py`) |
 | `../profile/banner-{light,dark}.svg` | the banner: disc, wordmark and line, for light and dark backgrounds |
 
 The saucer is always one colour, cut out of the disc. Signal stays the
 disc's colour only.
 
-Rebuild everything with `python3 -I brand/build.py <fonts-dir>`, where the
+Rebuild the rest with `python3 -I brand/build.py <fonts-dir>`, where the
 directory holds the brand's `Inter.woff2` and `JetBrainsMono.woff2`.
