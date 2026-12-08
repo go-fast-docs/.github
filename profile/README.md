@@ -3,7 +3,7 @@
   <img alt="go-fast: the truth is out there. go-fast helps you find it." src="https://raw.githubusercontent.com/go-fast-docs/.github/main/profile/banner-light.svg" width="520">
 </picture>
 
-Go libraries and a command that read documents of many formats into one model of text and tables, where every block records the place in the file it came from: a box on a page, a cell range, a byte range. Built for search and retrieval over real document collections, where an answer has to cite its source.
+Go libraries and a command that read documents of many formats into one model of text and tables, each block traced to its source: a box on a page, a cell range, a byte range. Built for search and retrieval over real document collections, where an answer has to cite its source.
 
 ```
 brew install AOShei/tap/gofast                                   # the command, on macOS
