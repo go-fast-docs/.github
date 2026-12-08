@@ -6,12 +6,14 @@
 Go libraries and a command that read documents of many formats into one model of text and tables, where every block records the place in the file it came from: a box on a page, a cell range, a byte range. Built for search and retrieval over real document collections, where an answer has to cite its source.
 
 ```
-brew install AOShei/tap/gofast                                 # the command, on macOS
-pip install go-fast-docs                                       # Python 3.10 or later
-go install github.com/go-fast-docs/go-fast/cmd/gofast@latest   # Go 1.26 or later
+brew install AOShei/tap/gofast                                   # the command, on macOS
+scoop bucket add aoshei https://github.com/AOShei/scoop-bucket   # the command, on Windows
+scoop install aoshei/gofast
+pip install go-fast-docs                                         # Python 3.10 or later
+go install github.com/go-fast-docs/go-fast/cmd/gofast@latest     # Go 1.26 or later
 ```
 
-Binaries for Linux, macOS and Windows are on the [releases page](https://github.com/go-fast-docs/go-fast/releases). Each library is pure Go: the standard library and go-fast modules, nothing else.
+Binaries for Linux, macOS and Windows, and `.deb` and `.rpm` packages for Linux, are on the [releases page](https://github.com/go-fast-docs/go-fast/releases). Each library is pure Go: the standard library and go-fast modules, nothing else.
 
 | Repository | Reads |
 |---|---|
