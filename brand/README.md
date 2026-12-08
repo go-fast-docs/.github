@@ -19,6 +19,7 @@ The wordmark is Inter 800 and the line JetBrains Mono, outlined to paths.
 | `gofast-icon-ink.svg` | where one colour is needed |
 | `gofast-avatar-1024.png` | avatars: the disc on a transparent background, so no square shows on a dark theme |
 | `../profile/banner-{light,dark}.svg` | the banner: disc, wordmark and line, for light and dark backgrounds |
+| `social/<repository>.png` (and `.svg`) | each repository's social preview, 1280×640: the disc, its name, what it reads and the line; uploaded in the repository's Settings > General > Social preview |
 
 The saucer is always one colour, cut out of the disc. Signal stays the
 disc's colour only.
