@@ -82,11 +82,8 @@ def banner(inter: TTFont, mono: TTFont, text: str, line: str) -> str:
     return svg(body, f"0 0 {width:.1f} {height:.1f}")
 
 
-def png(src: Path, out: Path, size: int, background: str | None = None) -> None:
-    args = ["rsvg-convert", "-w", str(size), "-h", str(size), str(src), "-o", str(out)]
-    if background:
-        args[1:1] = ["-b", background]
-    subprocess.run(args, check=True)
+def png(src: Path, out: Path, size: int) -> None:
+    subprocess.run(["rsvg-convert", "-w", str(size), "-h", str(size), str(src), "-o", str(out)], check=True)
 
 
 def main() -> int:
@@ -103,8 +100,9 @@ def main() -> int:
     (PROFILE / "banner-dark.svg").write_text(banner(inter, mono, BONE, SMOKE_ON_INK))
     for n in (512, 256, 128, 64, 32, 16):
         png(HERE / "gofast-icon.svg", HERE / f"gofast-icon-{n}.png", n)
-    # The organisation's avatar: the disc on a Bone square (GitHub rounds the corners).
-    png(HERE / "gofast-icon.svg", HERE / "gofast-avatar-1024.png", 1024, BONE)
+    # The organisation's avatar: the disc on a transparent background, so that
+    # no square shows around it on GitHub's dark theme.
+    png(HERE / "gofast-icon.svg", HERE / "gofast-avatar-1024.png", 1024)
     print("built")
     return 0
 
