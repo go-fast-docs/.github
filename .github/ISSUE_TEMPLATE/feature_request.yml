@@ -1,0 +1,10 @@
+name: Feature request
+description: A format, a feature, or something the output should carry
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What you would like
+      description: What it is for, and the files it concerns
+    validations:
+      required: true

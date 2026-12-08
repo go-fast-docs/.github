@@ -1,0 +1,36 @@
+name: Bug report
+description: Text read wrongly or left out, an error, or a crash
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: "`gofast -version`, or the module's version in go.mod"
+    validations:
+      required: true
+  - type: input
+    id: format
+    attributes:
+      label: Format
+      description: The kind of file, such as .docx, a scanned PDF or an Outlook .msg
+    validations:
+      required: true
+  - type: textarea
+    id: how
+    attributes:
+      label: How it was read
+      description: The command and its flags, or the code and options
+      render: shell
+  - type: textarea
+    id: what
+    attributes:
+      label: What came out, and what you expected
+    validations:
+      required: true
+  - type: checkboxes
+    id: file
+    attributes:
+      label: The file
+      options:
+        - label: Any file I attach is mine to share and holds nothing private.
+          required: true
