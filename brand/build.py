@@ -90,15 +90,15 @@ def png(src: Path, out: Path, width: int, height: int | None = None) -> None:
 # What each repository reads, for its social preview card.
 CARDS = {
     "go-fast": ["PDF · Office · OpenDocument · email", "HTML · XML · archives"],
-    "go-fast-core": ["The document model: text, tables", "and where they came from"],
+    "go-fast-core": ["Core utilities · document model"],
     "go-fast-pdf": ["PDF · XPS · OpenXPS"],
     "go-fast-ooxml": ["Word · Excel · PowerPoint 2007+", "Visio"],
     "go-fast-msbin": ["Word · Excel · PowerPoint 97–2003", "Word 6/95 · Excel 5/95"],
-    "go-fast-odf": ["OpenDocument text, spreadsheets,", "presentations and drawings"],
+    "go-fast-odf": ["OpenDocument text · spreadsheets", "presentations · drawings"],
     "go-fast-rtf": ["Rich Text Format"],
     "go-fast-html": ["HTML · Markdown · text · EPUB", "CSV · notebooks · JSON · YAML"],
     "go-fast-email": [".eml · .mbox · Outlook .msg", "TNEF · calendars · contacts"],
-    "go-fast-xml": ["XML of any schema,", "with built-in profiles"],
+    "go-fast-xml": ["XML · Any schema"],
 }
 
 
