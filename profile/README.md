@@ -10,6 +10,7 @@ brew install AOShei/tap/gofast                                   # the command, 
 scoop bucket add aoshei https://github.com/AOShei/scoop-bucket   # the command, on Windows
 scoop install aoshei/gofast
 pip install go-fast-docs                                         # Python 3.10 or later
+npm install go-fast-docs                                         # Node 22 or later
 go install github.com/go-fast-docs/go-fast/cmd/gofast@latest     # Go 1.26 or later
 ```
 
