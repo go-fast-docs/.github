@@ -5,6 +5,8 @@
 
 Go libraries and a command that read documents of many formats into one model of text and tables, each block traced to its source: a box on a page, a cell range, a byte range. Built for search and retrieval over real document collections, where an answer has to cite its source.
 
+**[Documentation](https://go-fast-docs.github.io/go-fast/)** · [Get started](https://go-fast-docs.github.io/go-fast/start/) · [Guides](https://go-fast-docs.github.io/go-fast/guides/) · [Supported file types](https://go-fast-docs.github.io/go-fast/#file-types) · [Reference](https://go-fast-docs.github.io/go-fast/reference/) · [Migration guide](https://go-fast-docs.github.io/go-fast/moving/)
+
 ```
 brew install AOShei/tap/gofast                                   # the command, on macOS
 scoop bucket add aoshei https://github.com/AOShei/scoop-bucket   # the command, on Windows
@@ -29,4 +31,17 @@ Binaries for Linux, macOS and Windows, and `.deb` and `.rpm` packages for Linux,
 | [go-fast-html](https://github.com/go-fast-docs/go-fast-html) | HTML, Markdown, plain text, EPUB, CSV, Jupyter notebooks, JSON, YAML, subtitles |
 | [go-fast-xml](https://github.com/go-fast-docs/go-fast-xml) | XML of any schema, with built-in profiles for legal, publishing, invoicing and other standards |
 
-Apache License 2.0; the [name and logo](https://github.com/go-fast-docs/go-fast/blob/main/TRADEMARKS.md) are not part of it. Made by [Andrew O’Shei](https://andrewoshei.com).
+## Licence, name and logo
+
+The code is open source under the Apache License 2.0: use it, change it and build it into commercial products, and keep the licence and the credits in `NOTICE`.
+
+The name and the logo have a few rules of their own:
+
+- **Show that you use go-fast.** Your app, website or company may say so with the name and the logo, without asking. The [official logos and a "built with go-fast" badge](https://github.com/go-fast-docs/go-fast/tree/main/brand) are ready to copy.
+- **Do not use them as an endorsement.** Nothing may suggest that go-fast or its author approves, recommends or sponsors your product or company.
+- **Do not change the logo.** Use the official files as they are, in any size.
+- **Give a fork its own name and logo.** Forks are welcome, and may say that they are a fork of go-fast.
+
+The [full rules](https://github.com/go-fast-docs/go-fast/blob/main/TRADEMARKS.md) are short.
+
+Made by [Andrew O’Shei](https://andrewoshei.com).
