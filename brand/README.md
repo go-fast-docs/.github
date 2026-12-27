@@ -1,5 +1,9 @@
 # The go-fast marks
 
+These files, and the banners in `profile`, are not under this repository's licence.
+Copyright 2025-2026 Andrew O'Shei, all rights reserved; what they may be used
+for is in [TRADEMARKS.md](https://github.com/go-fast-docs/go-fast/blob/main/TRADEMARKS.md).
+
 The saucer disc: a Signal disc with a saucer cut out of it in Bone, tilted
 as it moves. It follows the andrewoshei.com brand (its design system's
 colours, type and disc shape), as the AO monogram does.
