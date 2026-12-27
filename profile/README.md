@@ -31,16 +31,18 @@ Binaries for Linux, macOS and Windows, and `.deb` and `.rpm` packages for Linux,
 | [go-fast-html](https://github.com/go-fast-docs/go-fast-html) | HTML, Markdown, plain text, EPUB, CSV, Jupyter notebooks, JSON, YAML, subtitles |
 | [go-fast-xml](https://github.com/go-fast-docs/go-fast-xml) | XML of any schema, with built-in profiles for legal, publishing, invoicing and other standards |
 
-## Licence, name and logo
+## Licence
 
-The code is open source under the Apache License 2.0: use it, change it and build it into commercial products, and keep the licence and the credits in `NOTICE`.
+go-fast is licensed under the [Apache License 2.0](https://github.com/go-fast-docs/go-fast/blob/main/LICENSE). You may use, modify and distribute it, for any purpose, provided that you include the licence and the attribution notices in the `NOTICE` file.
 
-The name and the logo have a few rules of their own:
+## Name and logo
 
-- **Show that you use go-fast.** Your app, website or company may say so with the name and the logo, without asking. The [official logos and a "built with go-fast" badge](https://github.com/go-fast-docs/go-fast/tree/main/brand) are ready to copy.
-- **Do not use them as an endorsement.** Nothing may suggest that go-fast or its author approves, recommends or sponsors your product or company.
-- **Do not change the logo.** Use the official files as they are, in any size.
-- **Give a fork its own name and logo.** Forks are welcome, and may say that they are a fork of go-fast.
+The go-fast name and logo are not covered by the Apache License.
+
+- You may use them to show that your app, website or company uses go-fast. Official logo files are available [here](https://github.com/go-fast-docs/go-fast/tree/main/brand).
+- You may not use them to imply endorsement by go-fast or its author.
+- You may not modify the logo.
+- Forks must use a different name and logo.
 
 Full rules are available [here](https://github.com/go-fast-docs/go-fast/blob/main/TRADEMARKS.md).
 

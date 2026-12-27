@@ -23,6 +23,6 @@ The conventions every library follows are in [go-fast-core's README](https://git
 
 ## Licence and sign-off
 
-The go-fast repositories are under the Apache License 2.0, and so is what you contribute (section 5 of the licence).
+By contributing, you agree that your contributions are licensed under the Apache License 2.0.
 
-Sign off every commit with `git commit -s`. It adds a line with your name and e-mail address, and says that you wrote the change or have the right to give it under this licence, as the [Developer Certificate of Origin](https://developercertificate.org/) puts it. If a change holds code or data from elsewhere, say so in the pull request, with its source and licence.
+All commits must be signed off under the [Developer Certificate of Origin](https://developercertificate.org/), using `git commit -s`. If your contribution includes third-party code or data, state its source and licence in the pull request.
