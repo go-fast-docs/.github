@@ -29,4 +29,4 @@ Binaries for Linux, macOS and Windows, and `.deb` and `.rpm` packages for Linux,
 | [go-fast-html](https://github.com/go-fast-docs/go-fast-html) | HTML, Markdown, plain text, EPUB, CSV, Jupyter notebooks, JSON, YAML, subtitles |
 | [go-fast-xml](https://github.com/go-fast-docs/go-fast-xml) | XML of any schema, with built-in profiles for legal, publishing, invoicing and other standards |
 
-MIT licence. Made by [Andrew O’Shei](https://andrewoshei.com).
+Apache License 2.0; the [name and logo](https://github.com/go-fast-docs/go-fast/blob/main/TRADEMARKS.md) are not part of it. Made by [Andrew O’Shei](https://andrewoshei.com).

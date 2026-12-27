@@ -21,4 +21,8 @@ The conventions every library follows are in [go-fast-core's README](https://git
 - **Tests:** `go test ./...` passes, with a test for the change; `gofmt`, `go vet` and `staticcheck` are clean.
 - **CHANGELOG.md:** a line for anything that changes for someone using the library or the command.
 
-Contributions are made under the repository's MIT licence.
+## Licence and sign-off
+
+The go-fast repositories are under the Apache License 2.0, and so is what you contribute (section 5 of the licence).
+
+Sign off every commit with `git commit -s`. It adds a line with your name and e-mail address, and says that you wrote the change or have the right to give it under this licence, as the [Developer Certificate of Origin](https://developercertificate.org/) puts it. If a change holds code or data from elsewhere, say so in the pull request, with its source and licence.
