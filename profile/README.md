@@ -42,6 +42,6 @@ The name and the logo have a few rules of their own:
 - **Do not change the logo.** Use the official files as they are, in any size.
 - **Give a fork its own name and logo.** Forks are welcome, and may say that they are a fork of go-fast.
 
-The [full rules](https://github.com/go-fast-docs/go-fast/blob/main/TRADEMARKS.md) are short.
+Full rules are available [here](https://github.com/go-fast-docs/go-fast/blob/main/TRADEMARKS.md).
 
 Made by [Andrew O’Shei](https://andrewoshei.com).
