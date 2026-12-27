@@ -82,8 +82,40 @@ def banner(inter: TTFont, mono: TTFont, text: str, line: str) -> str:
     return svg(body, f"0 0 {width:.1f} {height:.1f}")
 
 
+def logo(inter: TTFont, text: str) -> str:
+    """The banner without its line: the disc and "go-fast"."""
+    size, pad = 120, 24
+    word, word_w = run(inter, "go-fast", size, tracking=-0.04)
+    cap = inter["OS/2"].sCapHeight * size / inter["head"].unitsPerEm
+    d, gap = cap * 1.05, 0.32 * size
+    k, base = d / 62, pad + d - (d - cap) / 2
+    descent = 0.22 * size
+    body = (f'<g transform="translate({pad - k:.2f} {pad - k:.2f}) scale({k:.4f})">{disc(SIGNAL, BONE)}</g>'
+            f'<path transform="translate({pad + d + gap:.2f} {base:.2f})" d="{word}" fill="{text}"/>')
+    return svg(body, f"0 0 {pad + d + gap + word_w + pad:.1f} {base + descent + pad:.1f}")
+
+
+def badge(inter: TTFont, mono: TTFont, ground: str, text: str, line: str) -> str:
+    """"built with", the disc and "go-fast" in a frame, 40 high, for a
+    README or the foot of a page."""
+    h, pad, d, size = 40, 14, 22, 20
+    built, built_w = run(mono, "built with", 13)
+    word, word_w = run(inter, "go-fast", size, tracking=-0.04)
+    cap = inter["OS/2"].sCapHeight * size / inter["head"].unitsPerEm
+    base = (h + cap) / 2
+    x, k = pad + built_w + 10, d / 62
+    w = x + d + 7 + word_w + pad
+    body = (f'<rect x="0.5" y="0.5" width="{w - 1:.2f}" height="{h - 1}" rx="8" fill="{ground}" stroke="{line}" stroke-opacity="0.5"/>'
+            f'<path transform="translate({pad} {base:.2f})" d="{built}" fill="{line}"/>'
+            f'<g transform="translate({x - k:.2f} {(h - d) / 2 - k:.2f}) scale({k:.4f})">{disc(SIGNAL, BONE)}</g>'
+            f'<path transform="translate({x + d + 7:.2f} {base:.2f})" d="{word}" fill="{text}"/>')
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w:.0f}" height="{h}" viewBox="0 0 {w:.2f} {h}">'
+            f'<title>built with go-fast</title>{body}</svg>\n')
+
+
 def png(src: Path, out: Path, width: int, height: int | None = None) -> None:
-    subprocess.run(["rsvg-convert", "-w", str(width), "-h", str(height or width), str(src), "-o", str(out)],
+    """The picture in this width; the height follows unless given."""
+    subprocess.run(["rsvg-convert", "-w", str(width), *(["-h", str(height)] if height else []), str(src), "-o", str(out)],
                    check=True)
 
 
@@ -155,6 +187,13 @@ def main() -> int:
         (HERE / name).write_text(svg(body, "0 0 64 64"))
     (PROFILE / "banner-light.svg").write_text(banner(inter, mono, INK, SMOKE))
     (PROFILE / "banner-dark.svg").write_text(banner(inter, mono, BONE, SMOKE_ON_INK))
+    # What others may show (TRADEMARKS.md in go-fast): copied to its brand/.
+    (HERE / "gofast-logo-light.svg").write_text(logo(inter, INK))
+    (HERE / "gofast-logo-dark.svg").write_text(logo(inter, BONE))
+    (HERE / "built-with-gofast-light.svg").write_text(badge(inter, mono, BONE, INK, SMOKE))
+    (HERE / "built-with-gofast-dark.svg").write_text(badge(inter, mono, INK, BONE, SMOKE_ON_INK))
+    for name in ("gofast-logo-light", "gofast-logo-dark"):
+        png(HERE / f"{name}.svg", HERE / f"{name}.png", 1200)
     for n in (512, 256, 128, 64, 32, 16):
         png(HERE / "gofast-icon.svg", HERE / f"gofast-icon-{n}.png", n)
     # The organisation's avatar: the disc on a transparent background, so that
