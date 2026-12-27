@@ -7,16 +7,18 @@ Go libraries and a command that read documents of many formats into one model of
 
 **[Documentation](https://go-fast-docs.github.io/go-fast/)** · [Get started](https://go-fast-docs.github.io/go-fast/start/) · [Guides](https://go-fast-docs.github.io/go-fast/guides/) · [Supported file types](https://go-fast-docs.github.io/go-fast/#file-types) · [Reference](https://go-fast-docs.github.io/go-fast/reference/) · [Migration guide](https://go-fast-docs.github.io/go-fast/moving/)
 
-```
-brew install AOShei/tap/gofast                                   # the command, on macOS
-scoop bucket add aoshei https://github.com/AOShei/scoop-bucket   # the command, on Windows
-scoop install aoshei/gofast
-pip install go-fast-docs                                         # Python 3.10 or later
-npm install go-fast-docs                                         # Node 22 or later
-go install github.com/go-fast-docs/go-fast/cmd/gofast@latest     # Go 1.26 or later
-```
+## Installation
 
-Binaries for Linux, macOS and Windows, and `.deb` and `.rpm` packages for Linux, are on the [releases page](https://github.com/go-fast-docs/go-fast/releases). Each library is pure Go: the standard library and go-fast modules, nothing else.
+go-fast is available for Linux, macOS and Windows. See the [installation guide](https://go-fast-docs.github.io/go-fast/start/install/) for all installation methods, or go directly to the instructions for:
+
+- [Command line](https://go-fast-docs.github.io/go-fast/start/command/)
+- [Python](https://go-fast-docs.github.io/go-fast/start/python/)
+- [Node.js](https://go-fast-docs.github.io/go-fast/start/nodejs/)
+- [Go](https://go-fast-docs.github.io/go-fast/start/go/)
+
+## Repositories
+
+Each library is pure Go: the standard library and go-fast modules, nothing else.
 
 | Repository | Reads |
 |---|---|
