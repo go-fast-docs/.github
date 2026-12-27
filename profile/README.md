@@ -3,7 +3,7 @@
   <img alt="go-fast: the truth is out there. go-fast helps you find it." src="https://raw.githubusercontent.com/go-fast-docs/.github/main/profile/banner-light.svg" width="520">
 </picture>
 
-Go libraries and a command that read documents of many formats into one model of text and tables, each block traced to its source: a box on a page, a cell range, a byte range. Built for search and retrieval over real document collections, where an answer has to cite its source.
+go-fast makes preparing documents for AI, data sets, knowledge bases, archival preservation and web publication easy. It can convert PDF, Office, email, web and XML files into clean Markdown, HTML, JSON or text. go-fast handles all of today's most commonly used document formats as well as legacy file types all the way back to Word 6.
 
 **[Documentation](https://go-fast-docs.github.io/go-fast/)** · [Get started](https://go-fast-docs.github.io/go-fast/start/) · [Guides](https://go-fast-docs.github.io/go-fast/guides/) · [Supported file types](https://go-fast-docs.github.io/go-fast/#file-types) · [Reference](https://go-fast-docs.github.io/go-fast/reference/) · [Migration guide](https://go-fast-docs.github.io/go-fast/moving/)
 
